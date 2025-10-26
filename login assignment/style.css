@@ -1,0 +1,17 @@
+.main-div{
+    justify-content: center;
+    text-align: center;
+    padding-top: 160px;
+}
+body{
+      background-image: linear-gradient(to right,  rgb(15, 124, 214),rgb(27, 218, 252));
+
+}
+input{
+    padding: 5px 10px;
+    margin-top: 15px;
+}
+button{
+    padding: 5px 10px;
+    margin-top: 15px;   
+}
